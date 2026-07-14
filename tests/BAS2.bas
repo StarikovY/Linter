@@ -1,0 +1,4 @@
+10 TRON 
+20 BEEP()
+30 TROFF
+40 PRINT "Finish" 
